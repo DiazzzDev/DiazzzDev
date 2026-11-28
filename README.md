@@ -1,37 +1,32 @@
-# Edwin Díaz | Backend Developer • Spring Boot [![committers.top badge](https://user-badge.committers.top/el_salvador_private/DiazzzDev.svg)](https://user-badge.committers.top/el_salvador_private/DiazzzDev)
+# Edwin Díaz
 
-Backend Developer with professional experience building enterprise applications and personal cloud-native projects.
+Backend Developer | Spring Boot • AWS
 
-### Current focus:  
-- Currently expanding my expertise in AWS Cloud, containerized deployments and CI/CD automation.
-- Building reliable backend applications following software engineering best practices.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwin-diaz-dev) [![committers.top badge](https://user-badge.committers.top/el_salvador_private/DiazzzDev.svg)](https://user-badge.committers.top/el_salvador_private/DiazzzDev)
 
-## Stats
-<!--START_SECTION:waka-->
+Backend developer with focus on reliable delivery. I work on the full delivery path, from data integrity and third-party integrations to CI/CD and cost-aware cloud infrastructure.
 
-```txt
-Java                392 hrs 10 mins       █████████▓░░░░░░░░░░░░░░░   38.46 %
-JavaScript          246 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   24.14 %
-TypeScript          144 hrs 5 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   14.13 %
-```
+### Current focus
 
-<!--END_SECTION:waka-->
+- Preparing for the AWS Certified Solutions Architect – Associate exam.
+- Evaluating cost trade-offs between enterprise monoliths and serverless architectures.
 
 ## Core competencies
 
-**Backend**: Java, Spring Boot, JPA/Hibernate, System design, REST APIs
+**Backend:** Java, Spring Boot, JPA/Hibernate, system design, REST APIs  
+**Cloud & DevOps:** AWS, GitHub Actions, Azure DevOps, Docker, CI/CD
+**Data & integrations:** PostgreSQL, Oracle Database, OAuth/OIDC, database modeling, payment gateways
 
-**Databases**: PostgreSQL, Oracle Database
+## Featured projects
 
-**Backend practices**: OAuth2 Resource Server, JWT, database modeling, unit testing
+[BFlow Studio](https://github.com/DiazzzDev/BFlow-Financial-Engine) • `Java` `Spring Boot` `PostgreSQL` `AWS` `Docker`
 
-**DevOps**: AWS, GitHub actions, Azure DevOps, Docker, Jira
+Cloud-native personal finance SaaS platform built for the El Salvador market.  
 
-## Featured project
+[BFlow Studio MCP Server](https://github.com/DiazzzDev/bflow-mcp) • `Java` `MCP` `Terraform` `AWS`
 
-**BFlow Studio** — Cloud-native personal finance SaaS platform built with Java, Spring Boot, PostgreSQL, AWS and Docker. [Repo](https://github.com/DiazzzDev/BFlow-Financial-Engine)
+MCP server that lets AI clients such as Claude query and manage BFlow data.  
 
-## Contributions & collaboration
+---
 
-- Open to contributions and collaboration on Spring Boot, Node.js or backend related projects.
-- Feel free to reach out if you'd like to collaborate.
+Open to contributions. Feel free to reach out if you'd like to collaborate.
