@@ -14,7 +14,7 @@ Backend developer with focus on reliable delivery. I work on the full delivery p
 ## Core competencies
 
 **Backend:** Java, Spring Boot, JPA/Hibernate, system design, REST APIs  
-**Cloud & DevOps:** AWS, GitHub Actions, Azure DevOps, Docker, CI/CD
+**Cloud & DevOps:** AWS, GitHub Actions, Azure DevOps, Docker, CI/CD  
 **Data & integrations:** PostgreSQL, Oracle Database, OAuth/OIDC, database modeling, payment gateways
 
 ## Featured projects
